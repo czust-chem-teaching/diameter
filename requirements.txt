@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+numba
+tqdm
+# GPU validation additionally requires a CUDA-enabled PyTorch installation.
+# Install the appropriate torch build for your CUDA environment separately.
